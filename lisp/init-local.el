@@ -98,8 +98,6 @@
         ))
 
 (with-eval-after-load 'org
-  (when  (maybe-require-package 'org-beautify-theme)
-    (load-theme 'org-beautify))
   (when (maybe-require-package 'org-journal)
     (setq org-journal-dir "~/work/org/journal")
     (setq org-journal-file-type 'weekly)
