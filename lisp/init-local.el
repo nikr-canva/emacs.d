@@ -23,6 +23,13 @@
     (add-to-list 'exec-path-from-shell-variables var)))
 (exec-path-from-shell-initialize)
 
+;; Async packcge compiles etc.
+
+(when (maybe-require-package 'async)
+  (dired-async-mode 1)
+  (async-bytecomp-package-mode 1)
+  )
+
 ;;; Treemacs
 (when (maybe-require-package 'treemacs)
   (require-package 'treemacs-projectile)
