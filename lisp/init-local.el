@@ -59,6 +59,12 @@
 
 (setq desktop-restore-eager 5)
 
+;; Terminal sessions share the desktop file with the GUI; restoring a
+;; frameset saved from a tty frame hangs the GUI.  So terminal sessions
+;; neither save nor restore frames, only buffers.
+(unless initial-window-system
+  (setq desktop-restore-frames nil))
+
 ;;; jsonnet-mode
 (when (require-package 'jsonnet-mode)
   (add-hook 'jsonnet-mode-hook 'eglot-ensure))
