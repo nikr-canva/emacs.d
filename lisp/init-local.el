@@ -5,6 +5,12 @@
 
 ;;; Code:
 
+(setq trusted-content
+      (append trusted-content
+              '("~/.emacs.d/lisp/")
+              '("~/work/")))
+
+
 ;;; <OPTION> as SUPER (S-*).
 (when *is-a-mac*
   (setq mac-option-modifier 'super))
