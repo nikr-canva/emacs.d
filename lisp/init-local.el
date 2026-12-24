@@ -31,10 +31,10 @@
 
 ;; Async packcge compiles etc.
 
-(when (maybe-require-package 'async)
-  (dired-async-mode 1)
-  (async-bytecomp-package-mode 1)
-  )
+;;(when (maybe-require-package 'async)
+;;  (dired-async-mode 1)
+;;  (async-bytecomp-package-mode 1)
+;;  )
 
 ;;; Treemacs
 (when (maybe-require-package 'treemacs)
