@@ -265,6 +265,12 @@ This is particularly so that Emacs forge will work."
 ;;; disable all the VC backends otehr than git.
 (setq vc-handled-backends '(Git))
 
+;;; Forge frontend thing.
+(when (file-directory-p "~/src/bellows")
+  (add-to-list 'load-path "~/src/bellows")
+  (require 'bellows)
+  (global-set-key (kbd "C-c f") #'bellows))
+
 (provide 'init-local)
 
 ;;; init-local.el ends here
